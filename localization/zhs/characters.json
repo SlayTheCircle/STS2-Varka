@@ -1,0 +1,18 @@
+{
+  "STS2_VARKA_CHARACTER_VARKA.title": "法尔伽",
+  "STS2_VARKA_CHARACTER_VARKA.titleObject": "法尔伽",
+  "STS2_VARKA_CHARACTER_VARKA.description": "向着新的远征目标进发的北风骑士。",
+  "STS2_VARKA_CHARACTER_VARKA.unlockText": "安装后即可游玩。",
+  "STS2_VARKA_CHARACTER_VARKA.aromaPrinciple": "",
+  "STS2_VARKA_CHARACTER_VARKA.bestiaryQuote": "尚未书写。",
+  "STS2_VARKA_CHARACTER_VARKA.cardsModifierTitle": "",
+  "STS2_VARKA_CHARACTER_VARKA.cardsModifierDescription": "",
+  "STS2_VARKA_CHARACTER_VARKA.eventDeathPrevention": "",
+  "STS2_VARKA_CHARACTER_VARKA.goldMonologue": "",
+  "STS2_VARKA_CHARACTER_VARKA.possessiveAdjective": "他的",
+  "STS2_VARKA_CHARACTER_VARKA.pronounObject": "他",
+  "STS2_VARKA_CHARACTER_VARKA.pronounPossessive": "他的",
+  "STS2_VARKA_CHARACTER_VARKA.pronounSubject": "他",
+  "STS2_VARKA_CHARACTER_VARKA.banter.alive.endTurnPing": "该我了。",
+  "STS2_VARKA_CHARACTER_VARKA.banter.dead.endTurnPing": "……交给你了。"
+}

@@ -1,0 +1,201 @@
+{
+  "textures": {
+    "res://STS2-Varka/images/timeline/sts2_varka_epoch_1_thumb.png": {
+      "size": [
+        272,
+        174
+      ]
+    },
+    "res://images/timeline/epoch_portraits/sts2_varka_epoch_1.png": {
+      "size": [
+        1672,
+        941
+      ]
+    },
+    "res://STS2-Varka/images/timeline/sts2_varka_epoch_2_thumb.png": {
+      "size": [
+        272,
+        174
+      ]
+    },
+    "res://images/timeline/epoch_portraits/sts2_varka_epoch_2.png": {
+      "size": [
+        1672,
+        941
+      ]
+    },
+    "res://STS2-Varka/images/timeline/sts2_varka_epoch_3_thumb.png": {
+      "size": [
+        272,
+        174
+      ]
+    },
+    "res://images/timeline/epoch_portraits/sts2_varka_epoch_3.png": {
+      "size": [
+        1672,
+        941
+      ]
+    },
+    "res://STS2-Varka/images/timeline/sts2_varka_epoch_4_thumb.png": {
+      "size": [
+        272,
+        174
+      ]
+    },
+    "res://images/timeline/epoch_portraits/sts2_varka_epoch_4.png": {
+      "size": [
+        1672,
+        941
+      ]
+    },
+    "res://STS2-Varka/images/powers/AdverseWindStrengthPower.png": {
+      "size": [
+        256,
+        256
+      ]
+    },
+    "res://STS2-Varka/images/powers/CunningStrategyPower.png": {
+      "size": [
+        256,
+        256
+      ]
+    },
+    "res://STS2-Varka/images/powers/BoreasOathStrengthPower.png": {
+      "size": [
+        256,
+        256
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_normal.png": {
+      "size": [
+        432,
+        648
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_attack.png": {
+      "size": [
+        972,
+        648
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_cast.png": {
+      "size": [
+        432,
+        648
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_down.png": {
+      "size": [
+        648,
+        324
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_merchant.png": {
+      "size": [
+        432,
+        648
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_rest_site.png": {
+      "size": [
+        432,
+        648
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_icon.png": {
+      "size": [
+        88,
+        88
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_icon_outline.png": {
+      "size": [
+        88,
+        88
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_map_marker.png": {
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_char_select.png": {
+      "size": [
+        264,
+        390
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_char_select_locked.png": {
+      "size": [
+        264,
+        390
+      ]
+    },
+    "res://STS2-Varka/images/characters/varka_char_select_bg.png": {
+      "size": [
+        1672,
+        941
+      ]
+    },
+    "res://STS2-Varka/images/hands/varka_point.png": {
+      "size": [
+        422,
+        1200
+      ]
+    },
+    "res://STS2-Varka/images/hands/varka_rock.png": {
+      "size": [
+        422,
+        1200
+      ]
+    },
+    "res://STS2-Varka/images/hands/varka_paper.png": {
+      "size": [
+        422,
+        1200
+      ]
+    },
+    "res://STS2-Varka/images/hands/varka_scissors.png": {
+      "size": [
+        422,
+        1200
+      ]
+    },
+    "res://STS2-Varka/images/energy/varka_energy_big.png": {
+      "size": [
+        256,
+        256
+      ]
+    },
+    "res://STS2-Varka/images/energy/varka_energy_text.png": {
+      "size": [
+        24,
+        24
+      ]
+    },
+    "res://STS2-Varka/images/energy/varka_spark.png": {
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://STS2-Varka/images/energy/varka_glow.png": {
+      "size": [
+        128,
+        128
+      ]
+    }
+  },
+  "files": [
+    "res://STS2-Varka/scenes/characters/varka_character.tscn",
+    "res://STS2-Varka/scenes/characters/varka_rest_site.tscn",
+    "res://STS2-Varka/scenes/characters/varka_merchant.tscn",
+    "res://STS2-Varka/scenes/characters/varka_char_select_bg.tscn",
+    "res://STS2-Varka/scenes/characters/varka_icon.tscn",
+    "res://STS2-Varka/scenes/characters/rig/varka_combat.tscn",
+    "res://STS2-Varka/scenes/combat/varka_energy_counter.tscn",
+    "res://STS2-Varka/scenes/vfx/varka_card_trail.tscn",
+    "res://STS2-Varka/materials/cards/varka_frame.tres"
+  ]
+}

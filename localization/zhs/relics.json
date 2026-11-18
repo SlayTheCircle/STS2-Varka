@@ -1,0 +1,17 @@
+{
+  "STS2_VARKA_RELIC_LETTER_FROM_SOMEONE.title": "谁人寄来的信笺",
+  "STS2_VARKA_RELIC_LETTER_FROM_SOMEONE.description": "战斗开始时，从2张谁人的思念中选择1张加入你的手牌。每消耗9点能量，重复触发此效果。",
+  "STS2_VARKA_RELIC_LETTER_FROM_SOMEONE.flavor": "",
+  "STS2_VARKA_RELIC_SCENTED_LETTER.title": "留有余香的书信",
+  "STS2_VARKA_RELIC_SCENTED_LETTER.description": "战斗开始时，从4张谁人的思念中选择1张加入你的手牌。每消耗9点能量，重复触发此效果。",
+  "STS2_VARKA_RELIC_SCENTED_LETTER.flavor": "",
+  "STS2_VARKA_RELIC_KNIGHTS_MAILBOX.title": "骑士的信箱",
+  "STS2_VARKA_RELIC_KNIGHTS_MAILBOX.description": "每回合第一次打出思念牌或转变思念类型时，对所有敌人造成5点伤害。",
+  "STS2_VARKA_RELIC_KNIGHTS_MAILBOX.flavor": "",
+  "STS2_VARKA_RELIC_SOUL_OF_BOREAS.title": "北风残魂",
+  "STS2_VARKA_RELIC_SOUL_OF_BOREAS.description": "受到致命伤害时，免疫这次伤害，获得2层无实体。战斗外触发时，无实体改在下一场战斗开始时获得。",
+  "STS2_VARKA_RELIC_SOUL_OF_BOREAS.flavor": "",
+  "STS2_VARKA_RELIC_FAVONIUS_INSIGNIA.title": "西风骑士军徽",
+  "STS2_VARKA_RELIC_FAVONIUS_INSIGNIA.description": "战斗开始时，获得1层人工制品。",
+  "STS2_VARKA_RELIC_FAVONIUS_INSIGNIA.flavor": ""
+}

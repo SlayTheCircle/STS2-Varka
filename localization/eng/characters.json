@@ -1,0 +1,18 @@
+{
+  "STS2_VARKA_CHARACTER_VARKA.title": "Varka",
+  "STS2_VARKA_CHARACTER_VARKA.titleObject": "Varka",
+  "STS2_VARKA_CHARACTER_VARKA.description": "The Knight of Boreas embarks on a new expedition.",
+  "STS2_VARKA_CHARACTER_VARKA.unlockText": "Available once installed.",
+  "STS2_VARKA_CHARACTER_VARKA.aromaPrinciple": "",
+  "STS2_VARKA_CHARACTER_VARKA.bestiaryQuote": "Not yet written.",
+  "STS2_VARKA_CHARACTER_VARKA.cardsModifierTitle": "",
+  "STS2_VARKA_CHARACTER_VARKA.cardsModifierDescription": "",
+  "STS2_VARKA_CHARACTER_VARKA.eventDeathPrevention": "",
+  "STS2_VARKA_CHARACTER_VARKA.goldMonologue": "",
+  "STS2_VARKA_CHARACTER_VARKA.possessiveAdjective": "his",
+  "STS2_VARKA_CHARACTER_VARKA.pronounObject": "him",
+  "STS2_VARKA_CHARACTER_VARKA.pronounPossessive": "his",
+  "STS2_VARKA_CHARACTER_VARKA.pronounSubject": "he",
+  "STS2_VARKA_CHARACTER_VARKA.banter.alive.endTurnPing": "My turn.",
+  "STS2_VARKA_CHARACTER_VARKA.banter.dead.endTurnPing": "...it's up to you."
+}

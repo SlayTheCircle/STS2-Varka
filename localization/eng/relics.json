@@ -1,0 +1,17 @@
+{
+  "STS2_VARKA_RELIC_LETTER_FROM_SOMEONE.title": "Someone's Letter",
+  "STS2_VARKA_RELIC_LETTER_FROM_SOMEONE.description": "At the start of combat, choose 1 of 2 Remembrances to add to your hand. For every 9 Energy you spend, repeat this effect.",
+  "STS2_VARKA_RELIC_LETTER_FROM_SOMEONE.flavor": "",
+  "STS2_VARKA_RELIC_SCENTED_LETTER.title": "Scented Letter",
+  "STS2_VARKA_RELIC_SCENTED_LETTER.description": "At the start of combat, choose 1 of 4 Remembrances to add to your hand. For every 9 Energy you spend, repeat this effect.",
+  "STS2_VARKA_RELIC_SCENTED_LETTER.flavor": "",
+  "STS2_VARKA_RELIC_KNIGHTS_MAILBOX.title": "Knight's Mailbox",
+  "STS2_VARKA_RELIC_KNIGHTS_MAILBOX.description": "The first time each turn you play a Remembrance or change its type, deal 5 damage to ALL enemies.",
+  "STS2_VARKA_RELIC_KNIGHTS_MAILBOX.flavor": "",
+  "STS2_VARKA_RELIC_SOUL_OF_BOREAS.title": "Soul of Boreas",
+  "STS2_VARKA_RELIC_SOUL_OF_BOREAS.description": "When you would take lethal damage, prevent that damage and gain 2 Intangible. Outside combat, gain that Intangible at the start of your next combat instead.",
+  "STS2_VARKA_RELIC_SOUL_OF_BOREAS.flavor": "",
+  "STS2_VARKA_RELIC_FAVONIUS_INSIGNIA.title": "Favonius Insignia",
+  "STS2_VARKA_RELIC_FAVONIUS_INSIGNIA.description": "At the start of combat, gain 1 Artifact.",
+  "STS2_VARKA_RELIC_FAVONIUS_INSIGNIA.flavor": ""
+}
