@@ -70,11 +70,7 @@ public static class Remembrance
         if (player.Creature.CombatState is not { } combat) return;
         CardModel[] all = CreateTokens(combat, player);
         // Starter offers two distinct, seeded options; refinement offers all four.
-#if MOD_GAME_0113_0
         if (count < all.Length) all = all.ToList().UnstableShuffle(player.RunState.Rng.CombatCardGeneration).ToArray();
-#else
-        if (count < all.Length) player.RunState.Rng.CombatCardGeneration.Shuffle(all);
-#endif
         CardModel[] options = count == 4 ? all : all.Take(count).ToArray();
         // The vanilla choose-a-card screen rejects more than three cards (Charlotte's
         // seven-news-card fix uses this same grid path).

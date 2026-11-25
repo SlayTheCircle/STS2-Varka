@@ -7,11 +7,7 @@ public sealed class IAmTheNorthwind : VarkaCardBase
     protected override IEnumerable<IHoverTip> AdditionalHoverTips => new IHoverTip[] { HoverTipFactory.FromPower<StrengthPower>(), HoverTipFactory.FromPower<VulnerablePower>() };
     protected override IEnumerable<DynamicVar> CanonicalVars => new DynamicVar[] { new DamageVar(24m, ValueProp.Move), new DynamicVar("Multiplier", 3m) };
 
-#if MOD_GAME_0107_1
-    public override decimal ModifyDamageAdditive(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource)
-#else
     public override decimal ModifyDamageAdditive(Creature? target, decimal amount, ValueProp props, Creature? dealer, CardModel? cardSource, CardPlay? cardPlay)
-#endif
         => cardSource == this && dealer == Owner.Creature && props.IsPoweredAttack()
             ? (Owner.Creature.GetPower<StrengthPower>()?.Amount ?? 0) * (DynamicVars["Multiplier"].IntValue - 1) : 0;
     public IAmTheNorthwind() : base(3, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy) { }
