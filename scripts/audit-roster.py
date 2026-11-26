@@ -20,12 +20,14 @@ policy = json.loads((Path(ROOT) / 'docs/history/design/roster-policy.json').read
 DEFERRED = set(policy['deferred'])
 TOKENS = set(policy['tokens'])
 ADDITIONS = set(policy['additions'])
+RENAMES = policy.get('renames', {})
 
 names = []
 for line in open(DOC, encoding='utf-8'):
     m = re.match(r'^(.+?)（(攻击|技能|能力)）', line.strip())
     if m:
-        names.append(m.group(1))
+        name = m.group(1)
+        names.append(RENAMES.get(name, name))
 design = set(names)
 if not design:
     print('错误: 设计花名册没有可解析的卡牌条目')

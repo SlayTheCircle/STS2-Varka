@@ -1,6 +1,5 @@
 namespace VarkaMod.Content.Cards;
 
-/// <summary>远途砺身：按原案与升级表实现。</summary>
 [RegisterCard(typeof(VarkaCardPool))]
 public sealed class JourneyTempering : VarkaCardBase
 {

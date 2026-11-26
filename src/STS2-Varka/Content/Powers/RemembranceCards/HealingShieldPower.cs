@@ -1,14 +1,17 @@
 namespace VarkaMod.Content.Powers;
 
 [RegisterPower]
-public sealed class HealingShieldPower : VarkaPowerBase, IVarkaHealingListener
+public sealed class HealingShieldPower : VarkaPowerBase
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 
-    public async Task AfterVarkaHealing(PlayerChoiceContext context, Player player, int amount, bool firstThisTurn)
+    public override Task AfterBlockGained(Creature creature, decimal amount, ValueProp props, CardModel? cardSource)
     {
-        if (player.Creature == Owner) await CreatureCmd.GainBlock(Owner, amount * Amount, ValueProp.Unpowered, null);
+        int healedPerStack = (int)(amount / 2m);
+        return creature == Owner && healedPerStack > 0
+            ? CreatureCmd.Heal(Owner, healedPerStack * Amount)
+            : Task.CompletedTask;
     }
     public override async Task AfterSideTurnEnd(PlayerChoiceContext context, CombatSide side, IEnumerable<Creature> participants)
     {

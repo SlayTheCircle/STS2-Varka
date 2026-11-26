@@ -1,12 +1,21 @@
 namespace VarkaMod.Content.Powers;
 [RegisterPower]
-public sealed class RenewedJourneyPower : VarkaPowerBase, IVarkaHealingListener
+public sealed class RenewedJourneyPower : VarkaPowerBase
 {
     public override PowerType Type => PowerType.Buff;
     public override PowerStackType StackType => PowerStackType.Counter;
 
-    public async Task AfterVarkaHealing(PlayerChoiceContext context, Player player, int amount, bool firstThisTurn)
+    private int _lastDrawTurn = -1;
+
+    public override Task AfterCardDrawn(PlayerChoiceContext context, CardModel card, bool fromHandDraw)
     {
-        if (player.Creature == Owner && firstThisTurn) await CardPileCmd.Draw(context, Amount, player);
+        if (fromHandDraw || card.Owner.Creature != Owner) return Task.CompletedTask;
+
+        int turn = card.Owner.PlayerCombatState!.TurnNumber;
+        if (_lastDrawTurn == turn) return Task.CompletedTask;
+        _lastDrawTurn = turn;
+
+        int cost = card.EnergyCost.GetWithModifiers(CostModifiers.All);
+        return cost > 0 ? CreatureCmd.Heal(Owner, cost * Amount) : Task.CompletedTask;
     }
 }

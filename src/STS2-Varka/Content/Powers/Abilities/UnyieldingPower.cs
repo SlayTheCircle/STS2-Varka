@@ -10,6 +10,7 @@ public sealed class UnyieldingPower : VarkaPowerBase
     {
         if (target != Owner || dealer?.Side != CombatSide.Enemy || !props.IsPoweredAttack() || result.UnblockedDamage <= 0 || _turn == Owner.Player!.PlayerCombatState!.TurnNumber) return;
         _turn = Owner.Player.PlayerCombatState.TurnNumber;
+        await CreatureCmd.Heal(Owner, Amount * 3);
         await PowerCmd.Apply<EnergyNextTurnPower>(context, Owner, Amount, Owner, null);
         await PowerCmd.Apply<DrawCardsNextTurnPower>(context, Owner, Amount * 2, Owner, null);
     }

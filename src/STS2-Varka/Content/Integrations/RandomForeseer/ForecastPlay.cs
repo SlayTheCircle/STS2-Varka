@@ -29,6 +29,8 @@ internal sealed class ForecastPlay(object simulator, CardPlay play, MethodInfo e
 
     public int Count(string name) => Card.DynamicVars[name].IntValue;
 
+    public void HealOwner(int amount) => Call(simulator, "Heal", Card.Owner.Creature, (decimal)amount);
+
     public void Attack(int hits, Creature? target = null)
     {
         if (hits <= 0) { return; }

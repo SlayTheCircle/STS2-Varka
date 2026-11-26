@@ -1,6 +1,5 @@
 namespace VarkaMod.Content.Cards;
 
-/// <summary>百折不屈：按原案与升级表实现。</summary>
 [RegisterCard(typeof(VarkaCardPool))]
 public sealed class Unyielding : VarkaCardBase
 {

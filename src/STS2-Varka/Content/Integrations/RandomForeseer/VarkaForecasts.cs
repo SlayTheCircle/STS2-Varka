@@ -16,6 +16,13 @@ internal static class VarkaForecasts
         {
             throw new ForecastUnavailable();
         }
+        var owner = forecast.Card.Owner;
+        if (owner.Creature.CurrentHp < owner.Creature.MaxHp
+            && owner.PlayerCombatState!.AllCards.Any(card => card is IVarkaHealingListener))
+        {
+            throw new ForecastUnavailable();
+        }
         forecast.Attack(forecast.Count("Hits"));
+        forecast.HealOwner(forecast.Count("Heal"));
     }
 }

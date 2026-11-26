@@ -1,11 +1,10 @@
 namespace VarkaMod.Content.Cards;
 
-/// <summary>清泉涤尘：按原案与升级表实现。</summary>
 [RegisterCard(typeof(VarkaCardPool))]
 public sealed class CleansingSpring : VarkaCardBase
 {
     protected override IEnumerable<IHoverTip> AdditionalHoverTips => new IHoverTip[] { HoverTipFactory.FromPower<WeakPower>(), HoverTipFactory.FromPower<VulnerablePower>() };
-    protected override IEnumerable<DynamicVar> CanonicalVars => new DynamicVar[] { new CardsVar(2) };
+    protected override IEnumerable<DynamicVar> CanonicalVars => new DynamicVar[] { new CardsVar(1) };
     public override IEnumerable<CardKeyword> CanonicalKeywords
     {
         get
@@ -16,7 +15,7 @@ public sealed class CleansingSpring : VarkaCardBase
         }
     }
 
-    public CleansingSpring() : base(1, CardType.Skill, CardRarity.Common, TargetType.Self) { }
+    public CleansingSpring() : base(0, CardType.Skill, CardRarity.Common, TargetType.Self) { }
     protected override async Task OnPlay(PlayerChoiceContext context, CardPlay play)
     {
         await CardPileCmd.Draw(context, DynamicVars.Cards.BaseValue, Owner);

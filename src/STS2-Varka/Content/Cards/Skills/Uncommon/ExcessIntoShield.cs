@@ -1,6 +1,6 @@
 namespace VarkaMod.Content.Cards;
 
-/// <summary>余力成盾：按原案与升级表实现。</summary>
+/// <summary>重整旗鼓。初始格挡结算后再赋予本回合的回血效果。</summary>
 [RegisterCard(typeof(VarkaCardPool))]
 public sealed class ExcessIntoShield : VarkaCardBase
 {

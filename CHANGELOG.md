@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Balance
+
+- 按 Mirror 的反馈调整清泉涤尘、挺剑立誓、归风凯歌、破釜前行、重整旗鼓（原余力成盾）、百折不屈、生机续行、润锋连斩和远途砺身。润锋连斩的 Random Foreseer 预测同步结算治疗。
+- Apply Mirror's balance feedback to Cleansing Spring, Sword Oath, Return Breeze, Desperate Advance, Rally the Ranks (formerly Excess into Shield), Unyielding, Renewed Journey, Flowing Blade, and Journey Tempering. Include Flowing Blade's healing in Random Foreseer forecasts.
+
 ### Compatibility
 
 - 将活跃游戏目标调整为 0.107.1／0.113.1，RitsuLib 0.113.x 兼容目标保持 0.113.0，最低依赖为 0.6.12，并更新变体打包与构建配置。
