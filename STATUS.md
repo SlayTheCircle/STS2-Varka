@@ -2,6 +2,12 @@
 
 > 支持政策：稳定版与 Beta 均只追各自最新版，无旧版 LTS。下文旧版本与双目标内容仅记录当时的构建／验收范围，不构成持续兼容承诺；详见[版本与兼容约定](docs/dev/versioning.md)。
 
+## 2026-12-01 · GitHub 首发 v0.1.0
+
+[GitHub Release](https://github.com/SlayTheCircle/STS2-Varka/releases/tag/v0.1.0) 提供正式版 0.111.1、Beta 0.114.0 的独立安装包、双变体布局包及各自的 SHA-256。最低依赖为 RitsuLib 0.6.16。
+
+[发布构建](https://github.com/SlayTheCircle/STS2-Varka/actions/runs/46618402291) 从标签 `d73fc1af` 生成附件。已从草稿回下载全部六份文件并核对哈希、清单、双版本 DLL 与 PCK。两版安装包分别在隔离的 Windows 游戏副本中通过无窗口原生选角、开局及首战验证。后续桌面试玩将复核鼠标交互与最终画面。
+
 ## 2026-11-30 · Random Foreseer 工坊兼容候选
 
 Stable 0.111.1 接受 RF 0.13.21 起的 0.13.x，Beta 0.114.0 接受 RF 0.17.0 起的 0.17.x。适配器按实际启用的 RF 副本检查内部接口，未通过时保持角色可玩。RitsuLib 最低版本仍为 0.6.16。
