@@ -2,13 +2,13 @@
 
 [English](README.en.md)
 
-《杀戮尖塔 2》的法尔伽角色模组，正在按完整原案制作。当前实现与限制见 [STATUS.md](STATUS.md)。
+法尔伽每在战斗中消耗 9 点能量，就能用信笺再选一次「谁人的思念」。初始信笺二选一，精炼后四选一。首发包含 91 张主卡、4 张生成牌、5 件遗物和 3 种药水。
 
 游戏支持仅跟随官方稳定版与 Beta 分支各自的最新版，不为旧版本提供 LTS 或持续兼容维护。支持政策见[版本与兼容约定](docs/dev/versioning.md)。
 
-## 当前交付状态
+## 获取与安装
 
-已准备供维护者本地试玩的完整候选包，尚未正式发布到工坊或Release。优先试玩目标为当前 Beta 最新版（实际验收版本见 STATUS），安装步骤见[试玩说明](docs/playtest.md)，实现与验证边界见 [STATUS](STATUS.md)。完整候选包含DLL、PCK及对应清单；单独DLL只用于开发验证。
+先安装 [RitsuLib 0.6.16 或更高版本](https://github.com/BAKAOLC/STS2-RitsuLib/releases)。关闭游戏，从 [GitHub Release](https://github.com/SlayTheCircle/STS2-Varka/releases/tag/v0.1.0) 下载对应分支的安装包，将压缩包内的 `STS2-Varka/` 放入游戏的 `mods/` 目录。正式版 0.111.1 选 `game-0.111.1.zip`，Beta 0.114.0 选 `game-0.114.0.zip`。已有旧版时，先将旧目录移出 `mods/`。
 
 ## 开发
 

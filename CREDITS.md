@@ -4,13 +4,13 @@
 
 | 贡献角色 | 公开署名 | 贡献说明 |
 |---|---|---|
-| 项目维护 | [3aKHP](https://github.com/3aKHP) | 模板提炼、管线与仓库维护 |
+| 项目维护 | [3aKHP](https://github.com/3aKHP) | 程序实现、构建管线、双语文本与仓库维护 |
 | 模板源工程 | STS2-Navia 全体贡献者 | 模板自其工程蒸馏而来，署名见[该仓库](https://github.com/SlayTheCircle/STS2-Navia/blob/main/CREDITS.md) |
-| 衍生 Mod 贡献 | （派生后填写） | 设计、美术、实现、试玩等角色按各衍生仓署名 |
+| 试玩与平衡 | [SkuldMirror](https://github.com/SkuldMirror) | 角色试玩与平衡调整反馈 |
 
 ## 第三方项目与素材
 
-依赖及其许可见 [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md)，软件与素材的许可范围见 [LICENSING](LICENSING.md)。本模板基于 [RitsuLib](https://github.com/BAKAOLC/STS2-RitsuLib)（MIT）生态构建。
+依赖及其许可见 [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md)，软件与素材的许可范围见 [LICENSING](LICENSING.md)。本模组使用 [RitsuLib](https://github.com/BAKAOLC/STS2-RitsuLib)（MIT）生态构建。
 
 ## 署名确认
 
@@ -18,4 +18,4 @@
 
 ## English summary
 
-Varka extraction, pipeline, and repository maintenance by 3aKHP; the template is distilled from the STS2-Navia project (see that repository for its full credits). Derived mods fill in their own contributor roles. Third-party dependencies are listed in THIRD_PARTY_NOTICES.md.
+Implementation, build tooling, localization and maintenance by 3aKHP. Playtesting and balance feedback by SkuldMirror. The project derives from STS2-Template and its predecessor, STS2-Navia.

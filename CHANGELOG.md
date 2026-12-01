@@ -2,6 +2,21 @@
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-01
+
+### 法尔伽 / Varka
+
+法尔伽每在战斗中消耗 9 点能量，就能用信笺再选一次「谁人的思念」。初始信笺二选一，精炼后四选一。首发包含 91 张主卡、4 张生成牌、5 件遗物和 3 种药水。
+
+Every 9 Energy Varka spends in combat, his letter offers another Remembrance. Choose from two options with the starter letter or four with the refined letter. Includes 91 main cards, four generated cards, five relics and three potions.
+
+### 兼容 / Compatibility
+
+- 正式版 0.111.1 与 Beta 0.114.0 均需 RitsuLib 0.6.16 或更高版本。
+- Both targets require RitsuLib 0.6.16 or newer. Optional Random Foreseer support was tested with 0.13.21 on stable and 0.17.1 on beta.
+
+## [Pre-release history]
+
 ### Balance
 
 - 按 Mirror 的反馈调整清泉涤尘、挺剑立誓、归风凯歌、破釜前行、重整旗鼓（原余力成盾）、百折不屈、生机续行、润锋连斩和远途砺身。润锋连斩的 Random Foreseer 预测同步结算治疗。

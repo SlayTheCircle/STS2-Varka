@@ -2,13 +2,13 @@
 
 [简体中文](README.md)
 
-A Varka mod for Slay the Spire 2. See [STATUS.md](STATUS.md) for implemented state and limits.
+Every 9 Energy Varka spends in combat, his letter offers another Remembrance. Choose from two options with the starter letter or four with the refined letter. Includes 91 main cards, four generated cards, five relics and three potions.
 
 Support follows only the latest version of each official game branch (stable and beta); older versions receive no LTS or ongoing compatibility maintenance. See the [versioning policy](docs/dev/versioning.md).
 
-## Current delivery state
+## Installation
 
-A complete local playtest candidate is available for the maintainer, with the latest beta version as the primary test target (see STATUS for the version actually validated). No public release or Workshop item has been published. See the [playtest instructions](docs/playtest.md) and [STATUS.md](STATUS.md) for installation and validation limits. The candidate includes the DLL, PCK, and matching manifest; compiling the DLL alone is a development check.
+Install [RitsuLib 0.6.16 or newer](https://github.com/BAKAOLC/STS2-RitsuLib/releases) and close the game. Download the ZIP ending in `game-0.111.1.zip` for stable 0.111.1 or `game-0.114.0.zip` for beta 0.114.0 from the [GitHub Release](https://github.com/SlayTheCircle/STS2-Varka/releases/tag/v0.1.0). Place the included `STS2-Varka/` folder under the game’s `mods/` directory. Move any previous copy outside `mods/` first.
 
 ## Development
 
