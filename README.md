@@ -8,6 +8,8 @@
 
 ## 获取与安装
 
+工坊订阅入口：[角色模组](https://steamcommunity.com/sharedfiles/filedetails/?id=3849033365) · [必需依赖 RitsuLib](https://steamcommunity.com/sharedfiles/filedetails/?id=3747602295)。
+
 先安装 [RitsuLib 0.6.16 或更高版本](https://github.com/BAKAOLC/STS2-RitsuLib/releases)。关闭游戏，从 [GitHub Release](https://github.com/SlayTheCircle/STS2-Varka/releases/tag/v0.1.0) 下载对应分支的安装包，将压缩包内的 `STS2-Varka/` 放入游戏的 `mods/` 目录。正式版 0.111.1 选 `game-0.111.1.zip`，Beta 0.114.0 选 `game-0.114.0.zip`。已有旧版时，先将旧目录移出 `mods/`。
 
 ## 开发

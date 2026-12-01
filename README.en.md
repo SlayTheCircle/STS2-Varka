@@ -8,6 +8,8 @@ Support follows only the latest version of each official game branch (stable and
 
 ## Installation
 
+Steam Workshop subscriptions: [Varka](https://steamcommunity.com/sharedfiles/filedetails/?id=3849033365) and [RitsuLib (required)](https://steamcommunity.com/sharedfiles/filedetails/?id=3747602295).
+
 Install [RitsuLib 0.6.16 or newer](https://github.com/BAKAOLC/STS2-RitsuLib/releases) and close the game. Download the ZIP ending in `game-0.111.1.zip` for stable 0.111.1 or `game-0.114.0.zip` for beta 0.114.0 from the [GitHub Release](https://github.com/SlayTheCircle/STS2-Varka/releases/tag/v0.1.0). Place the included `STS2-Varka/` folder under the game’s `mods/` directory. Move any previous copy outside `mods/` first.
 
 ## Development

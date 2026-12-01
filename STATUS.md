@@ -2,6 +2,10 @@
 
 > 支持政策：稳定版与 Beta 均只追各自最新版，无旧版 LTS。下文旧版本与双目标内容仅记录当时的构建／验收范围，不构成持续兼容承诺；详见[版本与兼容约定](docs/dev/versioning.md)。
 
+## 2026-12-01 · Steam 工坊首发提交
+
+SteamCMD 已成功提交 [Steam 工坊物品 3849033365](https://steamcommunity.com/sharedfiles/filedetails/?id=3849033365)。工坊内容取自 GitHub v0.1.0 的双版本包，并随首发提交了封面、中英简介和变更说明。
+
 ## 2026-12-01 · GitHub 首发 v0.1.0
 
 [GitHub Release](https://github.com/SlayTheCircle/STS2-Varka/releases/tag/v0.1.0) 提供正式版 0.111.1、Beta 0.114.0 的独立安装包、双变体布局包及各自的 SHA-256。最低依赖为 RitsuLib 0.6.16。
