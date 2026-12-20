@@ -21,7 +21,11 @@ public sealed class SoulOfBoreas : VarkaRelicBase
     }
 
     protected override IEnumerable<IHoverTip> AdditionalHoverTips => new[] { HoverTipFactory.FromPower<IntangiblePower>() };
+#if MOD_GAME_0115_0
+    public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? source, DamagePreviewTiming timing)
+#else
     public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props, Creature? dealer, CardModel? source)
+#endif
         => target == Owner.Creature && amount > 0 && amount >= target.CurrentHp ? 0 : amount;
     public override async Task AfterModifyingHpLostAfterOsty()
     {

@@ -2,6 +2,15 @@
 
 > 支持政策：稳定版与 Beta 均只追各自最新版，无旧版 LTS。下文旧版本与双目标内容仅记录当时的构建／验收范围，不构成持续兼容承诺；详见[版本与兼容约定](docs/dev/versioning.md)。
 
+## 2026-12-20 · Stable 0.111.1 与 Beta 0.115.0 兼容候选
+
+清单版本调整为 **0.1.1**，默认游戏引用升级为 **0.115.0**（保留 Stable **0.111.1**），两版均要求 RitsuLib **0.6.24**（Beta **0.115.0** 沿用 RitsuLib **0.114.0** ABI 基线，`scripts/dev-env.sh` 改为读取 `scripts/release/targets.json` 校验配对关系）。
+
+- 北风残魂 `ModifyHpLostAfterOstyLate` 按 `MOD_GAME_0115_0` 适配 0.115.0 新增的 `DamagePreviewTiming` 参数。
+- 可选 Random Foreseer 适配在 Beta **0.115.0** 上升级至 **0.20.x** 接口（`Predict` 返回 `CombatActionPredictionProjection` 并新增 `bool` 参数）；Stable **0.111.1** 保持 **0.13.21** 起的 0.13.x 约定。
+
+验证结果：`scripts/doctor.sh` 与源码检查通过；Beta 0.115.0、Stable 0.111.1 及 Loader 编译均为 0 警告、0 错误；两版 `LoaderProbe` 均通过（各发现 143 个法尔伽模型，仅加载壳对照与低版本 RitsuLib `0.6.23` 拒绝均通过）；`ContentContracts` 3 项测试与两版 `ContentExamples` 探针（均 0 警告、0 错误）通过。本轮未执行 PCK 打包、工坊上传或实机验收。
+
 ## 2026-12-01 · Steam 工坊首发提交
 
 SteamCMD 已成功提交 [Steam 工坊物品 3849033365](https://steamcommunity.com/sharedfiles/filedetails/?id=3849033365)。工坊内容取自 GitHub v0.1.0 的双版本包，并随首发提交了封面、中英简介和变更说明。

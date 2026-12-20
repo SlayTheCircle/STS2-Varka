@@ -2,6 +2,21 @@
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-20
+
+### 兼容 / Compatibility
+
+- 适配游戏 Beta 0.115.0（保留 Stable 0.111.1），两版均需 RitsuLib 0.6.24 或更高版本；Beta 0.115.0 沿用 RitsuLib 0.114.0 ABI 基线。
+- 更新北风残魂 `ModifyHpLostAfterOstyLate` 签名以匹配 0.115.0，并将 Beta 可选 Random Foreseer 适配升级到 0.20.x 接口。
+- Adapt for Slay the Spire 2 Beta 0.115.0 (keeping Stable 0.111.1); both targets require RitsuLib 0.6.24 or newer, with Beta 0.115.0 reusing the RitsuLib 0.114.0 ABI baseline.
+- Update Soul of Boreas' `ModifyHpLostAfterOstyLate` signature for 0.115.0 and update the optional Beta Random Foreseer adapter to the 0.20.x contract.
+
+### 工坊摘要 / Workshop summary
+
+适配游戏 Beta 0.115.0（保留正式版 0.111.1），依赖升级至 RitsuLib 0.6.24+，并同步更新 Beta 端 Random Foreseer 0.20.x 可选预测适配。
+
+Adapted for game Beta 0.115.0 (keeping Stable 0.111.1), updated the minimum dependency to RitsuLib 0.6.24+, and updated optional Beta Random Foreseer support for 0.20.x.
+
 ## [0.1.0] - 2026-12-01
 
 ### 法尔伽 / Varka
