@@ -1,0 +1,4 @@
+{
+  "zh": "0.1.0：首个公开版本，包含完整角色、卡牌、遗物、药水、先古对话与世界线内容；支持游戏 0.111.1／0.114.0，依赖 RitsuLib 0.6.16+。",
+  "en": "First public release with the complete character, cards, relics, potions, Ancient dialogues and worldline content. Supports game 0.111.1 / 0.114.0 with RitsuLib 0.6.16+."
+}
